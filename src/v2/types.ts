@@ -3,7 +3,7 @@ export type ProjectLink = {
   url: string;
   kind: "live" | "source" | "other";
 };
-export type tag = "JavaScript" | "React" | "Web App" | "Automotive" | "IndexedDB" | "API Integration" | "PWA" | "E-Learning" | "Search Functionality" | "Food" | "E-commerce" | "Design" | "Industrial" | "Supabase" | "NextJs" | "Cryptography";
+export type tag = "JavaScript" | "React" | "Web App" | "Automotive" | "IndexedDB" | "API Integration" | "PWA" | "E-Learning" | "Search Functionality" | "Food" | "E-commerce" | "Design" | "Industrial" | "Supabase" | "NextJs" | "Cryptography" | "TypeScript" | "Image Processing";
 
 export type category = "Automotive" | "Concept" | "Web App" | "Tools" | "Small Business" | "E-commerce" | "Learning" | "Client Work";
 

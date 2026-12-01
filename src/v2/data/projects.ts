@@ -33,7 +33,6 @@ export const projects: Project[] = [
         kind: "live",
       },
     ],
-    featured: true,
   },
   {
     slug: "apex-auto",
@@ -88,7 +87,6 @@ export const projects: Project[] = [
         kind: "live",
       },
     ],
-    featured: true,
   },
   {
     slug: "notes-app",
@@ -308,6 +306,60 @@ export const projects: Project[] = [
         kind: "source",
       },
     ],
+  },
+  {
+    slug: "bead-loom",
+    title: "Bead Loom",
+    cover: "/page-previews/bead-loom.jpg",
+    gallery: ["/gallery/bead-loom-editor.jpg"],
+    summary:
+      "A web tool for creating virtual bead art patterns, with ability to import images and convert them to bead art.",
+    description: [
+      "Bead Loom is a web tool for creating virtual bead art patterns. Import an image to convert it into a bead pattern, then use the interactive editor to customize the design and save it on your device.",
+      "Also helps build a shopping list for how many beads of each color are needed to complete the pattern.",
+      "Built with React and TypeScript, the editor includes a customizable color palette for selecting and managing bead colors.",
+    ],
+    categories: ["Tools"],
+    tags: ["React", "Web App", "TypeScript", "Image Processing", "Design"],
+    links: [
+      {
+        kind: "live",
+        label: "Try It Out",
+        url: "https://beadloom.verdantwebworks.com/",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "torque-track",
+    title: "Torque Track",
+    cover: "/page-previews/torque-track.jpg",
+    gallery: [],
+    summary:
+      "An application for automotive businesses and dealers to track customers, vehicles, create quotes and work orders, and suggest service based on vehicle maintenance records.",
+    description: [
+      "Torque Track is an application for automotive businesses and dealers to manage customers and vehicles, create quotes and work orders, and suggest services based on vehicle maintenance records.",
+      "It offers appointment scheduling, with a public facing api for customers to book appointments online from a dealer or shop's website with an embeddable component. The api also allows time constraints based on the shop's store hours and capacity limits, configurable by the administrator.",
+      "The application also includes a dashboard for managing appointments, customers, vehicles, quotes, and work orders.",
+      "Electronic dispatching, and productivity management tools for tracking technician workloads and shop performance.",
+      "Full stack application built with React and TypeScript, utilizing ShadCN UI components, and a per-device indexedDB as well as cloud sync features, creating a robust offline-first experience.",
+    ],
+    categories: ["Automotive", "Small Business", "Web App"],
+    tags: [
+      "API Integration",
+      "Automotive",
+      "Web App",
+      "IndexedDB",
+      "TypeScript",
+    ],
+    links: [
+      {
+        kind: "live",
+        label: "Check It Out",
+        url: "https://torquetrack.verdantwebworks.com/home",
+      },
+    ],
+    featured: true
   },
 ];
 
