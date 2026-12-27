@@ -406,8 +406,10 @@ export function HireMe() {
               >
                 <ChevronLeft size={16} /> Back
               </button>
+              {/* Keep Next and Submit distinct so the Next click cannot submit. */}
               {currentStep < STEPS.length - 1 ? (
                 <button
+                  key="next"
                   type="button"
                   className="btn btn-primary"
                   onClick={() => navigateStep(currentStep + 1)}
@@ -416,6 +418,7 @@ export function HireMe() {
                 </button>
               ) : (
                 <button
+                  key="submit"
                   type="submit"
                   className="btn btn-primary"
                   disabled={state.submitting || missingRequired}
